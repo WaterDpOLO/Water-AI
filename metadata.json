@@ -1,0 +1,8 @@
+{
+  "name": "Water AI",
+  "description": "Plataforma educativa fluida y potente. Especialista en programación, ciencias y humanidades con visión artificial y voz en tiempo real.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
